@@ -315,6 +315,11 @@ def match_credits(bank, items: dict, book: PartyBook, credit_notes, settings):
                 res.reasons.append(f"cheque {chq.group(1)} bounced on {r0['date']:%d-%b} ({r0['ref']}: "
                                    f"{r0['description']}) - money never arrived")
                 res.action = "None for this line. Watch this customer: bounced cheque this month."
+                fee = debits[debits["description"].str.upper().str.contains("CHQ RTN CHARGES")
+                             & (debits["date"] == r0["date"])]
+                if len(fee):
+                    res.action += (f" Recover the Rs {fee['debit'].sum():,.0f} bounce charges the bank "
+                                   f"took ({fee['ref'].iloc[0]}) from the customer.")
                 continue
 
         if not party:

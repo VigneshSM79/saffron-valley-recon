@@ -106,7 +106,16 @@ Every rule writes its reason into `matches.csv`. Nothing is hard-coded to a tran
     it is overdue, falls due before the next run, or its discount ends before the next run.
 12. **"Stop supplying" rule:** undisputed amount more than 30 days past due -> hold (key accounts
     escalate to the CFO). A bounced cheque this month -> supply only against cleared funds.
-13. The **Coastal PDF** prints one amount per row. Debit vs credit is decided by the running
+13. **Kisan's 2% discount** is worked out on the full bill amount including GST (Rs 2,40,000 -> Rs 4,800).
+    If Kisan only allows it on the taxable value, the saving is slightly smaller. Confirm with Kisan.
+14. **Vidarbha's bounced cheque** cost Rs 590 in bank charges (NSB-D009). I suggest recovering it
+    from Vidarbha.
+15. **s.43B(h)** (tax disallowance) applies to **micro and small** enterprises. Nashik's and Sharma's
+    exact category (micro/small/medium) is not in the files. Purchase should record it.
+16. **Statement integrity:** I re-added every running balance in both statements, with no gaps.
+    Northstar 1 Nov opening Rs 16,00,210.55 -> 30 Nov Rs 18,60,750.55. Coastal Rs 3,12,450 -> Rs 8,75,850.
+    The Rs 2,00,000 sweep out of Northstar on 28 Nov matches the Rs 2,00,000 into Coastal the same day.
+17. The **Coastal PDF** prints one amount per row. Debit vs credit is decided by the running
     balance, so it works for debits too.
 
 ## 6. Friday 4 Dec proposal (summary)
@@ -120,7 +129,7 @@ Every rule writes its reason into `matches.csv`. Nothing is hard-coded to a tran
 | B-509 | Deccan Logistics | DO NOT PAY | - | Duplicate of B-508 (same invoice DL/1187) |
 | B-503 | Nashik Spice Mills | DO NOT PAY | - | Already paid 15 Nov (NSB-D014, PO 3312) |
 | B-512 | Kisan Agro Oils | DO NOT PAY | - | Already paid 28 Nov (NSB-D029, KAO541) |
-| B-506, B-514 | Sharma Packaging (MSME) | HOLD | (2,62,000) | Bank account "changed" on 24 Nov by email from **sharma-packagng.in**, a look-alike of the real domain sharmapackaging.in. Call Sharma on a known number. B-506 is overdue, so resolve it this week |
+| B-506, B-514 | Sharma Packaging (MSME) | HOLD | (2,62,000) | Bank account "changed" on 24 Nov by email from **sharma-packagng.in**, a look-alike of the real domain sharmapackaging.in. **The vendor master already shows the new account (ending 9921) instead of the old verified one (ending 4410)**, so a normal Friday run would have paid the fraudster. Revert the master and call Sharma on a known number. B-506 is overdue, so resolve it this week |
 | B-510 | Bharat Cartons | HOLD | (1,26,000) | Not approved by anyone |
 
 Total to pay **Rs 6,64,700**. Northstar after the run: **Rs 11,96,051**, above the Rs 10 lakh floor.

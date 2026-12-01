@@ -99,6 +99,11 @@ def payment_run(bills, vendors, bank, settings) -> tuple[pd.DataFrame, dict]:
             if src and real and src != real:
                 msg += (f" - the request came from '{src}', NOT the vendor's registered domain '{real}'. "
                         "This looks like invoice fraud")
+            old = re.search(r"old A/c ending (\d+)", via or "", re.I)
+            if old and old.group(1) != str(v["Bank A/c (last 4)"]):
+                msg += (f". The vendor master ALREADY shows the new account ending {v['Bank A/c (last 4)']} "
+                        f"(old verified account ends {old.group(1)}) - anyone paying from the master today "
+                        "would pay the new account. Revert the master until the change is confirmed")
             action = "HOLD"
             notes.insert(0, msg + ". Call the vendor on a known phone number (not from that email) "
                          "to confirm before paying anything")
@@ -149,7 +154,7 @@ def payment_run(bills, vendors, bank, settings) -> tuple[pd.DataFrame, dict]:
 
         if is_msme and due < run and action in ("PAY", "HOLD"):
             notes.append("late MSME payment: interest under MSMED Act s.16 and tax disallowance "
-                         "under s.43B(h) if unpaid at year end")
+                         "under s.43B(h) for micro/small suppliers if unpaid at year end")
 
         rows.append({
             "run_date": run.strftime("%Y-%m-%d"), "bill_no": b["Bill No"], "vendor_code": b["Vendor Code"],

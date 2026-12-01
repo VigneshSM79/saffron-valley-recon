@@ -214,7 +214,7 @@ with tabs[4]:
     st.markdown("""
 **Rules used, in order**
 1. Never pay: not approved, duplicate, already paid in the bank statement, or bank details changed without a phone check.
-2. MSME vendors are paid by **min(agreed terms, 45 days)** - MSMED Act s.15. Late = compound interest at 3x RBI rate (s.16) and the expense is disallowed for tax until paid (Income Tax s.43B(h)). Unknown MSME status is treated as MSME.
+2. MSME vendors are paid by **min(agreed terms, 45 days)** - MSMED Act s.15. Late = compound interest at 3x RBI rate (s.16) and, for micro and small suppliers, the expense is disallowed for tax until paid (Income Tax s.43B(h)). Unknown MSME status is treated as MSME.
 3. Take every early-payment discount, on the last run before it expires.
 4. Everyone else is paid on the last run before the **agreed** due date - never early, never late. Stretching past agreed terms *is* paying late, so 60 days needs renegotiated terms, not silent delay.
 5. Keep the minimum balance in Northstar; if cash is short, MSME and overdue bills go first.
