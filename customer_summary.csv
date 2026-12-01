@@ -1,0 +1,11 @@
+customer_code,customer_name,total_open,overdue_undisputed,disputed,unapplied_credit,net_owed,worst_days_past_due,supply_recommendation,flags
+C03,Metro FreshMart Retail Pvt Ltd,892500.0,315000.0,105000.0,0.0,892500.0,34,"ESCALATE to CFO: key account, overdue > 30 days - CFO decides on hold","Rs 105,000 in dispute"
+C09,Vidarbha Trading Co,42000.0,23100.0,0.0,0.0,42000.0,36,HOLD new supply until overdue is paid,cheque bounced in November
+,Wardha Kirana Stores,21000.0,21000.0,0.0,0.0,21000.0,20,Verify customer exists before next supply,not in customer master / GSTIN invalid
+C01,Shree Balaji Traders,87150.0,52500.0,0.0,0.0,87150.0,5,Chase this week,
+C06,Patil & Sons,28350.0,28350.0,0.0,73500.0,-45150.0,3,"Settle credit: with customer's OK, use their Rs 73,500 credit against open invoices and refund the rest","holds Rs 73,500 of our money as unapplied credit"
+C04,Godavari Agencies,1680.0,0.0,1680.0,0.0,1680.0,0,Resolve dispute,"Rs 1,680 in dispute"
+C05,Nandi Foods Distribution,147000.0,0.0,0.0,0.0,147000.0,0,OK to supply,
+C11,Kaveri Mart LLP,67200.0,0.0,0.0,0.0,67200.0,0,OK to supply,
+C10,Ganesh Wholesale,53760.0,0.0,0.0,0.0,53760.0,0,OK to supply,
+C14,Om Sai Supermarkets,15750.0,0.0,0.0,0.0,15750.0,0,OK to supply,

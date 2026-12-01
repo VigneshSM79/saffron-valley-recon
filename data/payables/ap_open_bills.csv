@@ -1,0 +1,11 @@
+Bill No,Vendor Code,Vendor Invoice No,Bill Date,PO No,Amount (incl GST),GRN Note,Approved By
+B-503,V01,NSM/2210,2026-10-16,PO 3312,286000,,P. Kulkarni (Plant Head)
+B-506,V02,SP/7802,2026-10-12,PO 3290,164000,,P. Kulkarni (Plant Head)
+B-508,V03,DL/1187,2026-10-29,,42500,,A. Menon (Logistics)
+B-509,V03,DL/1187,2026-10-29,,42500,,A. Menon (Logistics)
+B-510,V05,BC/3301,2026-10-30,PO 3335,126000,,
+B-511,V01,NSM/2291,2026-11-02,PO 3341,318000,,P. Kulkarni (Plant Head)
+B-512,V04,KAO/541,2026-11-05,PO 3344,190000,,P. Kulkarni (Plant Head)
+B-513,V06,RCT/88,2026-11-10,PO 3350,75000,GRN 5120: 46 of 50 bags received,P. Kulkarni (Plant Head)
+B-514,V02,SP/7841,2026-11-06,PO 3346,98000,,P. Kulkarni (Plant Head)
+B-515,V04,KAO/556,2026-11-25,PO 3371,240000,,P. Kulkarni (Plant Head)

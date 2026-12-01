@@ -1,0 +1,17 @@
+customer_code,customer_name,document,document_type,source,doc_date,credit_days,due_date,invoice_amount,amount_due_after_credit_notes,received,tds_deducted,discount_allowed,open_amount,disputed_amount,days_since_invoice,days_past_due,ageing_bucket,status,notes
+C10,Ganesh Wholesale,INV-1035,Invoice,Tally,2026-11-09,30.0,2026-12-09,53760.0,53760.0,0.0,0.0,0.0,53760.0,0.0,21,0,Not due,Open,
+C04,Godavari Agencies,INV-1018,Invoice,Tally,2026-10-12,30.0,2026-11-11,84000.0,84000.0,82320.0,0.0,0.0,1680.0,1680.0,49,19,1-30 days overdue,Disputed,"customer took the 2% early-payment discount (Rs 1,680.00) but paid after 24 days; discount only allowed within 10 days"
+C11,Kaveri Mart LLP,INV-1041,Invoice,Tally,2026-11-20,45.0,2027-01-04,67200.0,67200.0,0.0,0.0,0.0,67200.0,0.0,10,0,Not due,Open,
+C03,Metro FreshMart Retail Pvt Ltd,INV-0995,Invoice,Tally,2026-08-12,60.0,2026-10-11,525000.0,525000.0,420000.0,0.0,0.0,105000.0,105000.0,110,50,31-60 days overdue,Disputed,"customer deducted Rs 105,000.00 using credit note CN-0042 (Short supply per GRN 4471), which nobody approved - so it does not count"
+C03,Metro FreshMart Retail Pvt Ltd,INV-1002,Invoice,Tally,2026-08-28,60.0,2026-10-27,315000.0,315000.0,0.0,0.0,0.0,315000.0,0.0,94,34,31-60 days overdue,Open,
+C03,Metro FreshMart Retail Pvt Ltd,INV-1031,Invoice,Tally,2026-11-02,60.0,2027-01-01,472500.0,472500.0,0.0,0.0,0.0,472500.0,0.0,28,0,Not due,Open,
+C05,Nandi Foods Distribution,INV-1027,Invoice,Tally,2026-10-22,45.0,2026-12-06,63000.0,63000.0,0.0,0.0,0.0,63000.0,0.0,39,0,Not due,Open,
+C05,Nandi Foods Distribution,INV-1043,Invoice,Tally,2026-11-23,45.0,2027-01-07,84000.0,84000.0,0.0,0.0,0.0,84000.0,0.0,7,0,Not due,Open,
+C14,Om Sai Supermarkets,INV-1045,Invoice,Tally,2026-11-25,30.0,2026-12-25,15750.0,15750.0,0.0,0.0,0.0,15750.0,0.0,5,0,Not due,Open,
+C06,Patil & Sons,INV-1030,Invoice,Tally,2026-10-28,30.0,2026-11-27,31500.0,28350.0,0.0,0.0,0.0,28350.0,0.0,33,3,1-30 days overdue,Open,"approved credit note CN-0043 Rs 3,150 (Rate difference)"
+C01,Shree Balaji Traders,INV-1029,Invoice,Tally,2026-10-26,30.0,2026-11-25,52500.0,52500.0,0.0,0.0,0.0,52500.0,0.0,35,5,1-30 days overdue,Open,
+C01,Shree Balaji Traders,INV-1046,Invoice,Tally,2026-11-26,30.0,2026-12-26,34650.0,34650.0,0.0,0.0,0.0,34650.0,0.0,4,0,Not due,Open,
+C09,Vidarbha Trading Co,INV-1011,Invoice,Tally,2026-09-25,30.0,2026-10-25,23100.0,23100.0,0.0,0.0,0.0,23100.0,0.0,66,36,31-60 days overdue,Open,
+C09,Vidarbha Trading Co,INV-1040,Invoice,Tally,2026-11-18,30.0,2026-12-18,18900.0,18900.0,0.0,0.0,0.0,18900.0,0.0,12,0,Not due,Open,
+,Wardha Kirana Stores,NGP-0090,Invoice,Branch (NGP-0090.pdf),2026-11-10,,2026-11-10,21000.0,21000.0,0.0,0.0,0.0,21000.0,0.0,20,20,1-30 days overdue,Unverified customer,customer not in customer master; buyer GSTIN '27AABFW1234K1Z' is invalid; not in Tally yet - branch invoice must be booked
+C06,Patil & Sons,Northstar NSB-013,Unapplied payment (customer credit),Northstar,2026-11-20,,,0.0,0.0,73500.0,0.0,0.0,-73500.0,0.0,10,0,Credit,Unapplied,duplicate payment: payer name matches customer 'Patil & Sons' | INV-1012 was already fully paid by Northstar NSB-004 - this looks like the same invoice paid twice
