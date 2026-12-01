@@ -153,7 +153,7 @@ with tabs[0]:
     st.dataframe(view[["txn_date", "bank", "bank_ref", "description", "amount", "status",
                        "customer_name", "applied_detail", "tds_amount", "discount_amount",
                        "unapplied_amount", "match_rule", "reason", "suggested_action"]],
-                 hide_index=True, use_container_width=True,
+                 hide_index=True, width="stretch",
                  column_config={"amount": st.column_config.NumberColumn(format="%.2f"),
                                 "reason": st.column_config.TextColumn(width="large")})
     st.download_button("Download matches.csv", m.to_csv(index=False), "matches.csv", "text/csv")
@@ -172,7 +172,7 @@ with tabs[1]:
     if not todo.empty:
         st.markdown("**Matched, but a follow-up is needed in Tally**")
         st.dataframe(todo[["bank_ref", "customer_name", "matched_invoices", "suggested_action"]],
-                     hide_index=True, use_container_width=True)
+                     hide_index=True, width="stretch")
 
 with tabs[2]:
     st.subheader(f"Who owes what as of {h['as_of']}")
@@ -183,9 +183,9 @@ with tabs[2]:
     piv["Total"] = piv.sum(axis=1)
     piv = piv.sort_values("Total", ascending=False)
     piv.loc["TOTAL"] = piv.sum()
-    st.dataframe(piv.style.format("{:,.0f}"), use_container_width=True)
+    st.dataframe(piv.style.format("{:,.0f}"), width="stretch")
     st.markdown("**Invoice by invoice** (unapplied customer credits shown as negative)")
-    st.dataframe(ag, hide_index=True, use_container_width=True)
+    st.dataframe(ag, hide_index=True, width="stretch")
     st.download_button("Download ageing.csv", ag.to_csv(index=False), "ageing.csv", "text/csv")
 
 with tabs[3]:
@@ -193,7 +193,7 @@ with tabs[3]:
     st.caption("A recommendation only - Sales and the CFO decide. Rule: undisputed amount more than "
                "30 days past due -> hold new supply (key accounts go to the CFO first). "
                "A bounced cheque this month -> supply only against cleared funds.")
-    st.dataframe(cust, hide_index=True, use_container_width=True)
+    st.dataframe(cust, hide_index=True, width="stretch")
 
 with tabs[4]:
     ps, pr = out["payment_summary"], out["payment_run"]
@@ -207,7 +207,7 @@ with tabs[4]:
     k[2].metric("Balance after run", inr(ps["closing_balance_after_run"]),
                 delta=f"floor {inr(ps['minimum_balance'])}", delta_color="off")
     k[3].metric("Held (fraud check / approval)", inr(ps["held_amount"]))
-    st.dataframe(pr, hide_index=True, use_container_width=True,
+    st.dataframe(pr, hide_index=True, width="stretch",
                  column_config={"reason": st.column_config.TextColumn(width="large")})
     st.download_button("Download friday_payment_run.csv", pr.to_csv(index=False),
                        "friday_payment_run.csv", "text/csv")
