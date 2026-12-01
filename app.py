@@ -21,7 +21,7 @@ st.set_page_config(page_title="Saffron Valley Foods - Money In / Money Out", lay
 
 # --------------------------------------------------------------- inputs
 SLOTS = {
-    "Bank statements (Northstar CSV / Coastal PDF or CSV)": ("bank", True, ["csv", "pdf"]),
+    "Bank statements (file name must start with 'northstar' or 'coastal')": ("bank", True, ["csv", "pdf"]),
     "Tally sales register (sales_register_tally_export.csv)": ("tally", False, ["csv"]),
     "Branch invoices (PDF) or branch_invoices_manual.csv": ("branch_invoices", True, ["pdf", "csv"]),
     "Customer master (customer_master.csv)": ("masters", False, ["csv"]),
